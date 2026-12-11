@@ -15,14 +15,14 @@ func main() {
 	var isStrict bool
 	var expression string
 
-	welcomeMessage := strings.Join([]string{
-		"Welcome to terminal basic calculator!",
-		"You can perform basic arithmetic operations like addition, subtraction, multiplication, and division.",
-		"Please enter your expressions in the format:e.g  3+5 with no spaces",
-		"You can use operators like +, -, *, and /. Happy calculating!",
-		"Note: The calculator follows BODMAS rules for operator precedence. you can bypass this by using the --ltr flag."}, "\n")
+	// welcomeMessage := strings.Join([]string{
+	// 	"Welcome to terminal basic calculator!",
+	// 	"You can perform basic arithmetic operations like addition, subtraction, multiplication, and division.",
+	// 	"Please enter your expressions in the format:e.g  3+5 with no spaces",
+	// 	"You can use operators like +, -, *, and /. Happy calculating!",
+	// 	"Note: The calculator follows BODMAS rules for operator precedence. you can bypass this by using the --ltr flag."}, "\n")
 
-	fmt.Println(color.CyanString(welcomeMessage))
+	// fmt.Println(color.CyanString(welcomeMessage))
 
 	operators := [4]rune{'/', '*', '+', '-'}
 
