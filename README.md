@@ -102,21 +102,21 @@ Result: 5
 You can build the calculator into an executable instead of running it through `go run`.
 
 ```bash
-go build -o calc
+go build
 ```
 
-On Windows, this produces `calc.exe`.
+On Windows, this produces `calculator.exe`.
 
 Run it with:
 
 ```bash
-./calc.exe "10+5*2"
+./calculator.exe "10+5*2"
 ```
 
 For left-to-right evaluation:
 
 ```bash
-./calc.exe --ltr "10+5*2"
+./calculator.exe --ltr "10+5*2"
 ```
 
 ## Project Structure
